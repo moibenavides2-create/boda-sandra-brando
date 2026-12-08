@@ -19,7 +19,7 @@ window.BODA = {
   /* Máximo de personas cuando el invitado entra por el link general (sin familia) */
   MAX: 1,
 
-  FECHA_LIMITE: "2026-12-06T23:59:59-05:00",
+  FECHA_LIMITE: "2027-01-03T23:59:59-05:00",
 
   /* Platos del menú, en orden (1, 2, 3) */
   DISHES: [
